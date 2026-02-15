@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes Virtuais
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Dados e Modelos (Não verisonar arquivos grandes)
+data/raw/
+data/external/
+models/
+*.model
+*.bin
+*.pt
+*.pth
+*.npz
+*.h5
+*.pkl
+
+# Logs e Experimentos temporários
+experiments/*/results/
+*.log
+
+# IDEs
+.vscode/
+.idea/
