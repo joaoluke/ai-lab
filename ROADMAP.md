@@ -1,32 +1,47 @@
-# Roadmap de Estudos
+# Roadmap de Estudos de IA
 
-## 1. Fundamentos
-- [ ] Vetores, norma, produto escalar
-- [ ] Similaridade de cosseno
-- [ ] Probabilidade básica
-- [ ] Intuição de gradiente e otimização
+## Fase 1: Fundamentos (O Despertar)
 
-## 2. NLP Clássico
-- [ ] Pré-processamento de texto (tokenização, lemmatização)
-- [ ] Bag of Words
-- [ ] TF-IDF
+_Foco: Habilidades essenciais para aprendizado profundo._
 
-## 3. Embeddings e Representação Vetorial
+- [ ] **Python básico**
+  - [ ] Variáveis, fluxo de controle e funções
+  - [ ] Módulos e depuração simples
+- [ ] **Álgebra Linear**
+  - [ ] Vetores e Matrizes
+  - [ ] Produto Escalar (Dot Product)
+- [ ] **Cálculo**
+  - [ ] Derivadas e Gradientes
+- [ ] **Probabilidade e Estatística**
+  - [ ] Perda, Verossimilhança e Incerteza
+- [ ] **Ferramentas**
+  - [ ] NumPy (Arrays e Matrizes)
+  - [ ] Pandas (Manipulação de dados)
+  - [ ] Matplotlib (Visualizações)
+- [ ] **Mini-projetos**
+  - [ ] Operações com matrizes manually vs NumPy
+  - [ ] Visualização de funções e gradientes
+
+## Fase 2: NLP e Embeddings
+
+- [ ] Pré-processamento de texto
+- [ ] Bag of Words / TF-IDF
 - [ ] Word2Vec (Skip-gram, CBOW)
 - [ ] Visualização com PCA e t-SNE
-- [ ] Doc2Vec
 
-## 4. Redes Neurais
-- [ ] Perceptron simples
-- [ ] Multi-Layer Perceptron (MLP)
-- [ ] Backpropagation na prática (implementação "from scratch")
+## Fase 3: Redes Neurais e Deep Learning
 
-## 5. Transformers e LLMs
+- [ ] Perceptron e MLP
+- [ ] Backpropagation (Implementação manual)
+- [ ] Funções de Ativação e Otimizadores
+
+## Fase 4: Transformers e LLMs
+
 - [ ] Mecanismo de Atenção (Self-Attention)
 - [ ] Tokenização (BPE, WordPiece)
-- [ ] Embeddings contextuais
-- [ ] Fine-tuning (conceito e prática simples)
+- [ ] Fine-tuning e RAG (Retrieval-Augmented Generation)
 
-## 6. Projetos Finais
-- [ ] **Buscador Semântico**: Buscar frases similares em um corpus.
-- [ ] **RAG Local**: Chatbot simples usando documentos locais como contexto.
+## Projetos Práticos
+
+- [ ] **Buscador Semântico**: Busca vetorial em corpus.
+- [ ] **Chatbot RAG**: Assistente com base de conhecimento local.
